@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7ff;
+    color: #222;
+}
+
+header {
+    background: #101b3c;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    color: #64d8ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #64d8ff;
+}
+
+.hero {
+    min-height: 85vh;
+    background: linear-gradient(135deg, #101b3c, #2855a5);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero span {
+    color: #64d8ff;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #64d8ff;
+    color: #101b3c;
+    padding: 13px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #17366e;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    width: 230px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px #0001;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #2855a5;
+    margin-bottom: 12px;
+}
+
+.skills {
+    background: #e9efff;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+footer {
+    background: #101b3c;
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+    nav {
+        margin-top: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>My Portfolio</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Hello, I'm <span>VEERATHILAGAM.S</span></h1>
+    <p>B.E Computer Science (AI & ML) Student</p>
+    <p>Welcome to my personal portfolio website!</p>
+    <a href="#about" class="btn">Know More</a>
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a B.E Computer Science (AI & ML) student
+        interested in technology, programming and web development.
+        I enjoy learning new skills and creating innovative projects.
+        My goal is to become a successful software developer.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>College</h3>
+            <p>Sri vengateshwara college of technology</p>
+            <p>B.E CS (AI & ML)</p>
+        </div>
+        <div class="card">
+            <h3>Current Year</h3>
+            <p>Second Year</p>
+            <p>2025 - 2029</p>
+        </div>
+    </div>
+</section>
+
+<section class="skills" id="skills">
+    <h2>My Skills</h2>
+    <div class="cards">
+        <div class="card"><h3>HTML</h3><p>Web Structure</p></div>
+        <div class="card"><h3>CSS</h3><p>Web Designing</p></div>
+        <div class="card"><h3>JavaScript</h3><p>Programming</p></div>
+        <div class="card"><h3>Python</h3><p>Programming Basics</p></div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>A personal website to showcase my profile and skills.</p>
+        </div>
+        <div class="card">
+            <h3>Task Management</h3>
+            <p>A simple project to manage daily tasks.</p>
+        </div>
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Learning and creating websites using HTML and CSS.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: veerathilagam883@gmail.com</p>
+    <p>Location: Tamil Nadu, India</p>
+    <p>Thank you for visiting my portfolio!</p>
+</section>
+
+<footer>
+    <p>© 2026 My Personal Portfolio | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
